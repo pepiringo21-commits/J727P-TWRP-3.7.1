@@ -1,9 +1,15 @@
 # Plan de compilación y validación
 
+## Identificación confirmada
+- Modelo: `SM-J727P`
+- Codename: `j7popltespr`
+- Firmware confirmado por el usuario: `J727PVPU2AQI3` (letra I)
+- Android: 7.0
+- Plataforma del árbol: Qualcomm `msm8953`, GPU Adreno 506
+
 ## Datos comprobados del árbol `android-9.0`
 - `TARGET_OTA_ASSERT_DEVICE := j7popltespr,SM-J727P,J727P`
 - Arquitectura ARM64 principal y ARM secundaria
-- Plataforma Qualcomm `msm8953`, GPU Adreno 506
 - `TARGET_KERNEL_CONFIG := j7popltespr_defconfig`
 - `BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb`
 - Page size 2048; kernel base `0x80000000`
@@ -14,10 +20,10 @@
 - Device tree TeamWin: rama `android-9.0`
 - Kernel J727P: rama `master`
 
-## Identificación del firmware: discrepancia pendiente
-El usuario comunicó inicialmente `J727PVPU2AQ13`. Los historiales públicos del SM-J727P muestran un firmware `J727PVPU2AQI3` (la tercera posición del sufijo es la letra I, no el número 1), Android 7.0, con fecha de septiembre de 2017. La cadena comunicada y la cadena publicada no deben tratarse como equivalentes sin comprobar el teléfono o el paquete original. El kernel comunitario documenta un boot image de `J727PVPU1AQF5`, no de AQI3/AQ13; la compatibilidad exacta del kernel con el firmware instalado sigue sin verificarse.
+## Verificación pendiente del firmware
+El usuario confirmó el identificador `J727PVPU2AQI3`. Falta obtener el paquete stock exacto de Sprint para extraer y comparar boot image, kernel, DTB, ramdisk y parámetros de arranque. El kernel comunitario documenta un boot image de `J727PVPU1AQF5`, por lo que su compatibilidad exacta con AQI3 todavía no está demostrada.
 
-Antes de compilar una imagen destinada al dispositivo, confirmar el número exacto en Ajustes > Acerca del dispositivo > Información de software o mediante el paquete stock correspondiente.
+No asumir que un kernel de otra revisión de firmware es intercambiable sin comparación binaria y pruebas.
 
 ## Entorno y primer intento de build
 Usar Linux (Ubuntu recomendado) o WSL2 configurado. Windows 11 sin entorno Linux no es un entorno nativo adecuado para compilar Android Recovery.
@@ -34,7 +40,7 @@ mka recoveryimage
 Es una ruta inicial propuesta, no una compilación ya confirmada. Si el manifest no resuelve o el target no aparece, detenerse y corregir las dependencias; no cambiar a una rama moderna a ciegas.
 
 ## Verificaciones obligatorias antes de flashear
-1. Obtener firmware stock exacto del build confirmado o boot/recovery stock verificado.
+1. Obtener firmware stock exacto `J727PVPU2AQI3` o boot/recovery stock verificado.
 2. Comparar kernel, DTB, cmdline, board ID, offsets y page size.
 3. Confirmar tabla de particiones real y capacidad de recovery en el teléfono.
 4. Revisar fstab, cifrado, almacenamiento, USB, táctil, pantalla y brillo.
