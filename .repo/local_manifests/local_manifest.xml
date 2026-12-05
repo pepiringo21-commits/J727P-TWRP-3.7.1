@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github-local" fetch="https://github.com/" />
+  <project name="TeamWin/android_device_samsung_j7popltespr"
+           path="device/samsung/j7popltespr"
+           remote="github-local"
+           revision="android-9.0" />
+  <project name="animania260/android_kernel_samsung_j7poplte_usa_spr"
+           path="kernel/samsung/msm8953"
+           remote="github-local"
+           revision="master" />
+</manifest>
