@@ -2,12 +2,12 @@
 
 Proyecto comunitario para preparar y validar un recovery TWRP para el Samsung Galaxy J7 Perx de Sprint.
 
-## Identificación
+## Identificación confirmada
 - Modelo: `SM-J727P`
 - Codename: `j7popltespr`
 - Plataforma: Qualcomm MSM8953 / Adreno 506
-- Firmware comunicado inicialmente: `J727PVPU2AQ13` (pendiente de confirmar)
-- Firmware que aparece en los historiales consultados: `J727PVPU2AQI3` (letra I), Android 7.0, septiembre de 2017
+- Firmware confirmado por el usuario: `J727PVPU2AQI3` (letra I)
+- Android de destino: Android 7.0
 - Tamaño de recovery declarado por el árbol: 33,554,432 bytes (32 MiB)
 
 ## Estado de versión
