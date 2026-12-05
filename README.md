@@ -6,8 +6,8 @@ Proyecto comunitario para preparar y validar un recovery TWRP para el Samsung Ga
 - Modelo: `SM-J727P`
 - Codename: `j7popltespr`
 - Plataforma: Qualcomm MSM8953 / Adreno 506
-- Firmware indicado: `J727PVPU2AQ13`
-- Android indicado: 7.0
+- Firmware comunicado inicialmente: `J727PVPU2AQ13` (pendiente de confirmar)
+- Firmware que aparece en los historiales consultados: `J727PVPU2AQI3` (letra I), Android 7.0, septiembre de 2017
 - Tamaño de recovery declarado por el árbol: 33,554,432 bytes (32 MiB)
 
 ## Estado de versión
@@ -21,6 +21,7 @@ La primera meta reproducible es compilar y validar la base `3.7.0_9` del disposi
 - Árbol Team Win: https://github.com/TeamWin/android_device_samsung_j7popltespr/tree/android-9.0
 - Kernel comunitario: https://github.com/animania260/android_kernel_samsung_j7poplte_usa_spr
 - Descargas oficiales: https://eu.dl.twrp.me/j7popltespr/
+- Firmware e historial SM-J727P: https://www.sammobile.com/samsung/galaxy-j7-perx/firmware/
 - Guía Team Win: https://twrp.me/faq/howtocompiletwrp.html
 
 ## Seguridad
