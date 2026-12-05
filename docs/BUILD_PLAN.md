@@ -14,7 +14,10 @@
 - Device tree TeamWin: rama `android-9.0`
 - Kernel J727P: rama `master`
 
-El README del kernel describe el SM-J727P y Android 7.0, pero el boot image que documenta es de `J727PVPU1AQF5`, no del firmware indicado `J727PVPU2AQ13`. La compatibilidad exacta con AQ13 sigue pendiente.
+## Identificación del firmware: discrepancia pendiente
+El usuario comunicó inicialmente `J727PVPU2AQ13`. Los historiales públicos del SM-J727P muestran un firmware `J727PVPU2AQI3` (la tercera posición del sufijo es la letra I, no el número 1), Android 7.0, con fecha de septiembre de 2017. La cadena comunicada y la cadena publicada no deben tratarse como equivalentes sin comprobar el teléfono o el paquete original. El kernel comunitario documenta un boot image de `J727PVPU1AQF5`, no de AQI3/AQ13; la compatibilidad exacta del kernel con el firmware instalado sigue sin verificarse.
+
+Antes de compilar una imagen destinada al dispositivo, confirmar el número exacto en Ajustes > Acerca del dispositivo > Información de software o mediante el paquete stock correspondiente.
 
 ## Entorno y primer intento de build
 Usar Linux (Ubuntu recomendado) o WSL2 configurado. Windows 11 sin entorno Linux no es un entorno nativo adecuado para compilar Android Recovery.
@@ -31,7 +34,7 @@ mka recoveryimage
 Es una ruta inicial propuesta, no una compilación ya confirmada. Si el manifest no resuelve o el target no aparece, detenerse y corregir las dependencias; no cambiar a una rama moderna a ciegas.
 
 ## Verificaciones obligatorias antes de flashear
-1. Obtener firmware stock exacto `J727PVPU2AQ13` o boot/recovery stock verificado de ese build.
+1. Obtener firmware stock exacto del build confirmado o boot/recovery stock verificado.
 2. Comparar kernel, DTB, cmdline, board ID, offsets y page size.
 3. Confirmar tabla de particiones real y capacidad de recovery en el teléfono.
 4. Revisar fstab, cifrado, almacenamiento, USB, táctil, pantalla y brillo.
